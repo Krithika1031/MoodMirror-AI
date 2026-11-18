@@ -36,8 +36,8 @@ The project captures an image from the user's webcam, sends it to a Python backe
 5. Emotion scores are generated.
 6. Results are displayed visually on the website.
 
-## Live Demo
-https://moodmirror-ai.vercel.app
+## Live deployment link 
+https://moodmirror-ai-frontend.onrender.com
 
 ## Screenshots
 
