@@ -41,8 +41,6 @@ https://moodmirror-ai-frontend.onrender.com
 
 ## Screenshots
 
-## Screenshots
-
 ### Home Page
 
 ![Home Page](screenshots/home.png)
