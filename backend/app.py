@@ -9,7 +9,7 @@ app = Flask(__name__)
 CORS(app, resources={
     r"/*": {
         "origins": [
-            "https://moodmirror-ai-frontend.vercel.app/",
+            "https://moodmirror-ai-frontend.vercel.app",
             "http://localhost:5500"
         ]
     }
