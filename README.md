@@ -37,7 +37,7 @@ The project captures an image from the user's webcam, sends it to a Python backe
 6. Results are displayed visually on the website.
 
 ## Live deployment link 
-https://moodmirror-ai-frontend.onrender.com
+[https://moodmirror-ai-frontend.vercel.app]
 
 ## Screenshots
 
